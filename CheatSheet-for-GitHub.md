@@ -10,7 +10,7 @@
 
 * `cd "{your project}"` : transfer current location to {your project}
 
-  * `cd\` : takes you to the top directory (AKA - C:\>)
+  * `cd\` : takes you to the top directory (AKA- `C:\>`)
 
   * `cd..` takes you one folder up
 
