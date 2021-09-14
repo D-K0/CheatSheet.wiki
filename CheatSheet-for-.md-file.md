@@ -25,6 +25,8 @@ Table (uses html tags):
   * `<tr>` : row
     * `<td>` : coloumn
     * `<th>` : head column
+
+_single cell:_
 ```
 <table> <tr> <td>
   
@@ -33,12 +35,9 @@ Table (uses html tags):
 </td> </tr> </table>
 ```
 
-or 
-```
-
+_multiple cells:_
 ```
 <table> 
-  
 <tr> 
 <th>{H1}</th>
 <th>{H2}</th>
@@ -54,7 +53,7 @@ or
 <td>{C22}</td>
 </tr>
 </table>
-
+```
 or
 ```
 H1 | H2
