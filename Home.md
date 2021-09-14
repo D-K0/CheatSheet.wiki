@@ -1,1 +1,1 @@
-[GIT & GitHub] (github-work-with-project)
+* [GIT & GitHub](CheatSheet-for-GitHub)
