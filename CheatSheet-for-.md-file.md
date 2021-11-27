@@ -13,7 +13,8 @@ emphsize:
 * `_ {txt} _`or `*{txt}*`  : italic
 * `__ {txt} __` or `**{txt}**` : bold (double italic symbols)
 * `~~{txt}~~` : strike through
-* ` \`{text}`\ ` : square thingy
+* `<ins> {txt} <\ins>` : underline
+* `` `{text}` `` : square thingy
 
 Lists:
 * `*{space}` : unordered first level
