@@ -16,6 +16,8 @@
 
   * `cd directory`, `cd next/specific-directory`, `cd C:\Users\specific-directory` takes you to a specific directory
 
+  * `git clone -b <branch> <remote_repo>` clones a specific branch to local repo 
+
 
 ---
 ---
