@@ -16,8 +16,6 @@
 
   * `cd directory`, `cd next/specific-directory`, `cd C:\Users\specific-directory` takes you to a specific directory
 
-  * `git clone -b <branch> <remote_repo>` clones a specific branch to local repo 
-
 
 ---
 ---
@@ -56,3 +54,5 @@ How to stat new project:
 * copy the repository URL
 
 9.0 `git clone <url>` : clones GitHub repository to local environment
+
+10.0 `git clone -b <branch> <remote_repo>` clones a specific branch to local repo 
